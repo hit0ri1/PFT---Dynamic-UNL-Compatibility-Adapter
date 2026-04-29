@@ -1,0 +1,74 @@
+{
+  "evidence_refs": [],
+  "generated_at": "2026-04-29T00:00:00Z",
+  "intake_schema_version": "unl-scoring-compat.v1",
+  "reason_codes": [
+    "MISSING_EVIDENCE_REF",
+    "OPTIONAL_FIELD_GAP",
+    "REQUIRED_FIELD_GAP",
+    "open_appeal"
+  ],
+  "review_summary": {
+    "authorized_override": null,
+    "compatibility_findings": [
+      {
+        "code": "REQUIRED_FIELD_GAP",
+        "field": "latest_decision.event_id",
+        "message": "Required downstream compatibility field is absent."
+      },
+      {
+        "code": "OPTIONAL_FIELD_GAP",
+        "field": "source_event_counts",
+        "message": "Optional downstream context is absent."
+      },
+      {
+        "code": "MISSING_EVIDENCE_REF",
+        "field": "evidence_refs",
+        "message": "No evidence references were available to preserve in downstream payloads."
+      }
+    ],
+    "open_appeal": {
+      "event_id": null,
+      "evidence_refs": [],
+      "expires_at": null,
+      "reason_codes": [],
+      "review_type": "appeal",
+      "state": "open",
+      "target_decision_event_id": null
+    },
+    "requires_human_review": true,
+    "review_state": "appeal_open"
+  },
+  "scope_note": "Read-only compatibility payload from public registry-state outputs; no validator scoring rules or registry mutations are executed.",
+  "score_input_fields": {
+    "evidence_ref_count": 0,
+    "has_authorized_override": false,
+    "has_open_appeal": true,
+    "operator_action_flags": [
+      "monitor_next_epoch",
+      "review_appeal"
+    ],
+    "probation_expires_at": null,
+    "registry_decision": "watchlist",
+    "registry_status": "watchlist",
+    "state_flags": [
+      "open_appeal"
+    ],
+    "status_reason_codes": [
+      "MISSING_EVIDENCE_REF",
+      "OPTIONAL_FIELD_GAP",
+      "REQUIRED_FIELD_GAP",
+      "open_appeal"
+    ],
+    "validator_id": "val-watchlist-appeal-001"
+  },
+  "source_registry_record": {
+    "active_status": "watchlist",
+    "latest_decision": "watchlist",
+    "latest_decision_at": null,
+    "latest_decision_event_id": null,
+    "projection_source": "registry-state-feed",
+    "validator_id": "val-watchlist-appeal-001"
+  },
+  "verdict": "insufficient_evidence"
+}

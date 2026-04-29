@@ -1,0 +1,42 @@
+{
+  "compatibility_findings": [
+    {
+      "code": "REQUIRED_FIELD_GAP",
+      "field": "latest_decision.event_id",
+      "message": "Required downstream compatibility field is absent."
+    },
+    {
+      "code": "OPTIONAL_FIELD_GAP",
+      "field": "source_event_counts",
+      "message": "Optional downstream context is absent."
+    },
+    {
+      "code": "MISSING_EVIDENCE_REF",
+      "field": "evidence_refs",
+      "message": "No evidence references were available to preserve in downstream payloads."
+    }
+  ],
+  "generated_at": "2026-04-29T00:00:00Z",
+  "history_schema_version": "validator-history-compat.v1",
+  "review_refs": {
+    "authorized_override": null,
+    "open_appeal": null
+  },
+  "review_state": "manual_review",
+  "scope_note": "Append-ready history shape only; this adapter does not append to a live validator-history service.",
+  "timeline_event": {
+    "decision": "manual_review",
+    "event_id": null,
+    "event_type": "registry_state_projection",
+    "evidence_refs": [],
+    "occurred_at": null,
+    "reason_codes": [
+      "MISSING_EVIDENCE_REF",
+      "OPTIONAL_FIELD_GAP",
+      "REQUIRED_FIELD_GAP",
+      "missing_evidence"
+    ],
+    "status": "manual_review"
+  },
+  "validator_id": "val-manual-missing-001"
+}

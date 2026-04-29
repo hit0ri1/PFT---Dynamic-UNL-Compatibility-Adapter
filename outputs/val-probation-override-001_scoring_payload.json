@@ -1,0 +1,67 @@
+{
+  "evidence_refs": [
+    "ipfs://bafy-probation-window"
+  ],
+  "generated_at": "2026-04-29T00:00:00Z",
+  "intake_schema_version": "unl-scoring-compat.v1",
+  "reason_codes": [
+    "MISSED_CHECKPOINT_WINDOW",
+    "OVERRIDE_AUTHORIZED",
+    "PROBATION_REQUIRED",
+    "REGIONAL_OUTAGE_ACCEPTED",
+    "authorized_override"
+  ],
+  "review_summary": {
+    "authorized_override": {
+      "event_id": "rev-002",
+      "evidence_refs": [
+        "ipfs://bafy-probation-override"
+      ],
+      "expires_at": "2026-05-01T00:00:00Z",
+      "reason_codes": [
+        "OVERRIDE_AUTHORIZED",
+        "REGIONAL_OUTAGE_ACCEPTED"
+      ],
+      "review_type": "override",
+      "state": "authorized",
+      "target_decision_event_id": "dec-005"
+    },
+    "compatibility_findings": [],
+    "open_appeal": null,
+    "requires_human_review": true,
+    "review_state": "override_authorized"
+  },
+  "scope_note": "Read-only compatibility payload from public registry-state outputs; no validator scoring rules or registry mutations are executed.",
+  "score_input_fields": {
+    "evidence_ref_count": 1,
+    "has_authorized_override": true,
+    "has_open_appeal": false,
+    "operator_action_flags": [
+      "apply_override_review",
+      "schedule_followup_review"
+    ],
+    "probation_expires_at": "2026-05-08T00:00:00Z",
+    "registry_decision": "probation",
+    "registry_status": "probation",
+    "state_flags": [
+      "authorized_override"
+    ],
+    "status_reason_codes": [
+      "MISSED_CHECKPOINT_WINDOW",
+      "OVERRIDE_AUTHORIZED",
+      "PROBATION_REQUIRED",
+      "REGIONAL_OUTAGE_ACCEPTED",
+      "authorized_override"
+    ],
+    "validator_id": "val-probation-override-001"
+  },
+  "source_registry_record": {
+    "active_status": "probation",
+    "latest_decision": "probation",
+    "latest_decision_at": "2026-04-24T13:00:00Z",
+    "latest_decision_event_id": "dec-005",
+    "projection_source": "registry-state-feed",
+    "validator_id": "val-probation-override-001"
+  },
+  "verdict": "hold_review"
+}

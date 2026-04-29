@@ -1,0 +1,61 @@
+{
+  "compatibility_findings": [
+    {
+      "code": "REQUIRED_FIELD_GAP",
+      "field": "latest_decision.event_id",
+      "message": "Required downstream compatibility field is absent."
+    },
+    {
+      "code": "OPTIONAL_FIELD_GAP",
+      "field": "source_event_counts",
+      "message": "Optional downstream context is absent."
+    },
+    {
+      "code": "OPTIONAL_FIELD_GAP",
+      "field": "probation_expires_at",
+      "message": "Optional downstream context is absent."
+    },
+    {
+      "code": "STATUS_MAPPING_CONFLICT",
+      "field": "probation_expires_at",
+      "message": "Probation status should expose a probation expiry timestamp."
+    },
+    {
+      "code": "MISSING_EVIDENCE_REF",
+      "field": "evidence_refs",
+      "message": "No evidence references were available to preserve in downstream payloads."
+    }
+  ],
+  "generated_at": "2026-04-29T00:00:00Z",
+  "history_schema_version": "validator-history-compat.v1",
+  "review_refs": {
+    "authorized_override": {
+      "event_id": null,
+      "evidence_refs": [],
+      "expires_at": null,
+      "reason_codes": [],
+      "review_type": "override",
+      "state": "authorized",
+      "target_decision_event_id": null
+    },
+    "open_appeal": null
+  },
+  "review_state": "override_authorized",
+  "scope_note": "Append-ready history shape only; this adapter does not append to a live validator-history service.",
+  "timeline_event": {
+    "decision": "probation",
+    "event_id": null,
+    "event_type": "registry_state_projection",
+    "evidence_refs": [],
+    "occurred_at": null,
+    "reason_codes": [
+      "MISSING_EVIDENCE_REF",
+      "OPTIONAL_FIELD_GAP",
+      "REQUIRED_FIELD_GAP",
+      "STATUS_MAPPING_CONFLICT",
+      "authorized_override"
+    ],
+    "status": "probation"
+  },
+  "validator_id": "val-probation-override-001"
+}

@@ -1,0 +1,61 @@
+{
+  "finding_counts": {
+    "MISSING_EVIDENCE_REF": 1
+  },
+  "generated_at": "2026-04-29T00:00:00Z",
+  "mapped_fields": [
+    {
+      "history_field": "validator_id",
+      "registry_state_field": "validator_id",
+      "scoring_field": "score_input_fields.validator_id"
+    },
+    {
+      "history_field": "timeline_event.status",
+      "registry_state_field": "active_status",
+      "scoring_field": "score_input_fields.registry_status/verdict"
+    },
+    {
+      "history_field": "timeline_event.decision",
+      "registry_state_field": "latest_decision",
+      "scoring_field": "source_registry_record/latest_decision"
+    },
+    {
+      "history_field": "timeline_event.evidence_refs",
+      "registry_state_field": "evidence_refs",
+      "scoring_field": "evidence_refs"
+    },
+    {
+      "history_field": "timeline_event.reason_codes",
+      "registry_state_field": "reason_codes",
+      "scoring_field": "reason_codes"
+    },
+    {
+      "history_field": "review_refs.open_appeal",
+      "registry_state_field": "open_appeal",
+      "scoring_field": "review_summary.open_appeal"
+    },
+    {
+      "history_field": "review_refs.authorized_override",
+      "registry_state_field": "authorized_override",
+      "scoring_field": "review_summary.authorized_override"
+    },
+    {
+      "history_field": "compatibility_findings context",
+      "registry_state_field": "operator_action_flags",
+      "scoring_field": "score_input_fields.operator_action_flags"
+    }
+  ],
+  "mapped_validator_count": 4,
+  "missing_or_ambiguous_fields": [
+    "No public UNL scoring contract was available for numeric score deltas, quorum exposure, or threshold profile fields in registry-state snapshots.",
+    "Dashboard rows omit evidence_refs, latest_decision event IDs, decision timestamps, and review evidence details.",
+    "Validator-history append identity, retention policy, and idempotency key semantics are not expressed by the registry-state feed."
+  ],
+  "recommended_schema_additions": [
+    "Expose downstream-required scoring feature names and accepted nullability in a public UNL scoring intake schema.",
+    "Add a stable validator_history_event_id or idempotency key to registry-state projections.",
+    "Add structured evidence objects with id, dimension, uri, produced_by, and observed_at rather than string-only evidence refs.",
+    "Publish review-state enum and allowed appeal/override combinations for validator-history consumers."
+  ],
+  "report_schema_version": "compatibility-report.v1"
+}

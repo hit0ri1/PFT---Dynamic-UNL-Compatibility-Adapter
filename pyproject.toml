@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pft-dynamic-unl-compatibility-adapter"
+version = "1.0.0"
+description = "Read-only adapter from registry-state feed outputs to UNL scoring and validator-history payloads."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Post Fiat Task" }]
+dependencies = []
+
+[project.scripts]
+pft-unl-compat-adapter = "pft_dynamic_unl_adapter.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

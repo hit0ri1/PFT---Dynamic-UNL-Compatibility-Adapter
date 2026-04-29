@@ -1,0 +1,31 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.org/pft/dynamic-unl/scoring-payload.schema.json",
+  "title": "UNLScoringCompatibilityPayload",
+  "type": "object",
+  "required": [
+    "intake_schema_version",
+    "generated_at",
+    "source_registry_record",
+    "verdict",
+    "score_input_fields",
+    "evidence_refs",
+    "review_summary",
+    "reason_codes",
+    "scope_note"
+  ],
+  "properties": {
+    "intake_schema_version": { "type": "string" },
+    "generated_at": { "type": "string" },
+    "source_registry_record": { "type": "object" },
+    "verdict": {
+      "type": "string",
+      "enum": ["eligible", "watchlist", "hold_review", "insufficient_evidence"]
+    },
+    "score_input_fields": { "type": "object" },
+    "evidence_refs": { "type": "array", "items": { "type": "string" } },
+    "review_summary": { "type": "object" },
+    "reason_codes": { "type": "array", "items": { "type": "string" } },
+    "scope_note": { "type": "string" }
+  }
+}

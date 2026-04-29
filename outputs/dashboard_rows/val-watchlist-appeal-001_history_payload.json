@@ -1,0 +1,50 @@
+{
+  "compatibility_findings": [
+    {
+      "code": "REQUIRED_FIELD_GAP",
+      "field": "latest_decision.event_id",
+      "message": "Required downstream compatibility field is absent."
+    },
+    {
+      "code": "OPTIONAL_FIELD_GAP",
+      "field": "source_event_counts",
+      "message": "Optional downstream context is absent."
+    },
+    {
+      "code": "MISSING_EVIDENCE_REF",
+      "field": "evidence_refs",
+      "message": "No evidence references were available to preserve in downstream payloads."
+    }
+  ],
+  "generated_at": "2026-04-29T00:00:00Z",
+  "history_schema_version": "validator-history-compat.v1",
+  "review_refs": {
+    "authorized_override": null,
+    "open_appeal": {
+      "event_id": null,
+      "evidence_refs": [],
+      "expires_at": null,
+      "reason_codes": [],
+      "review_type": "appeal",
+      "state": "open",
+      "target_decision_event_id": null
+    }
+  },
+  "review_state": "appeal_open",
+  "scope_note": "Append-ready history shape only; this adapter does not append to a live validator-history service.",
+  "timeline_event": {
+    "decision": "watchlist",
+    "event_id": null,
+    "event_type": "registry_state_projection",
+    "evidence_refs": [],
+    "occurred_at": null,
+    "reason_codes": [
+      "MISSING_EVIDENCE_REF",
+      "OPTIONAL_FIELD_GAP",
+      "REQUIRED_FIELD_GAP",
+      "open_appeal"
+    ],
+    "status": "watchlist"
+  },
+  "validator_id": "val-watchlist-appeal-001"
+}

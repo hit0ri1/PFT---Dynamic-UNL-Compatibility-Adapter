@@ -1,0 +1,42 @@
+{
+  "compatibility_findings": [],
+  "generated_at": "2026-04-29T00:00:00Z",
+  "history_schema_version": "validator-history-compat.v1",
+  "review_refs": {
+    "authorized_override": null,
+    "open_appeal": {
+      "event_id": "rev-001",
+      "evidence_refs": [
+        "ipfs://bafy-watchlist-appeal"
+      ],
+      "expires_at": "2026-05-02T00:00:00Z",
+      "reason_codes": [
+        "APPEAL_OPEN",
+        "OPERATOR_EVIDENCE_PENDING"
+      ],
+      "review_type": "appeal",
+      "state": "open",
+      "target_decision_event_id": "dec-004"
+    }
+  },
+  "review_state": "appeal_open",
+  "scope_note": "Append-ready history shape only; this adapter does not append to a live validator-history service.",
+  "timeline_event": {
+    "decision": "watchlist",
+    "event_id": "dec-004",
+    "event_type": "registry_state_projection",
+    "evidence_refs": [
+      "ipfs://bafy-watchlist-latency"
+    ],
+    "occurred_at": "2026-04-25T08:30:00Z",
+    "reason_codes": [
+      "APPEAL_OPEN",
+      "LATENCY_VARIANCE",
+      "OPERATOR_EVIDENCE_PENDING",
+      "PEER_REVIEW_REQUESTED",
+      "open_appeal"
+    ],
+    "status": "watchlist"
+  },
+  "validator_id": "val-watchlist-appeal-001"
+}

@@ -1,0 +1,42 @@
+{
+  "compatibility_findings": [],
+  "generated_at": "2026-04-29T00:00:00Z",
+  "history_schema_version": "validator-history-compat.v1",
+  "review_refs": {
+    "authorized_override": {
+      "event_id": "rev-002",
+      "evidence_refs": [
+        "ipfs://bafy-probation-override"
+      ],
+      "expires_at": "2026-05-01T00:00:00Z",
+      "reason_codes": [
+        "OVERRIDE_AUTHORIZED",
+        "REGIONAL_OUTAGE_ACCEPTED"
+      ],
+      "review_type": "override",
+      "state": "authorized",
+      "target_decision_event_id": "dec-005"
+    },
+    "open_appeal": null
+  },
+  "review_state": "override_authorized",
+  "scope_note": "Append-ready history shape only; this adapter does not append to a live validator-history service.",
+  "timeline_event": {
+    "decision": "probation",
+    "event_id": "dec-005",
+    "event_type": "registry_state_projection",
+    "evidence_refs": [
+      "ipfs://bafy-probation-window"
+    ],
+    "occurred_at": "2026-04-24T13:00:00Z",
+    "reason_codes": [
+      "MISSED_CHECKPOINT_WINDOW",
+      "OVERRIDE_AUTHORIZED",
+      "PROBATION_REQUIRED",
+      "REGIONAL_OUTAGE_ACCEPTED",
+      "authorized_override"
+    ],
+    "status": "probation"
+  },
+  "validator_id": "val-probation-override-001"
+}

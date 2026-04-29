@@ -1,0 +1,86 @@
+{
+  "evidence_refs": [],
+  "generated_at": "2026-04-29T00:00:00Z",
+  "intake_schema_version": "unl-scoring-compat.v1",
+  "reason_codes": [
+    "MISSING_EVIDENCE_REF",
+    "OPTIONAL_FIELD_GAP",
+    "REQUIRED_FIELD_GAP",
+    "STATUS_MAPPING_CONFLICT",
+    "authorized_override"
+  ],
+  "review_summary": {
+    "authorized_override": {
+      "event_id": null,
+      "evidence_refs": [],
+      "expires_at": null,
+      "reason_codes": [],
+      "review_type": "override",
+      "state": "authorized",
+      "target_decision_event_id": null
+    },
+    "compatibility_findings": [
+      {
+        "code": "REQUIRED_FIELD_GAP",
+        "field": "latest_decision.event_id",
+        "message": "Required downstream compatibility field is absent."
+      },
+      {
+        "code": "OPTIONAL_FIELD_GAP",
+        "field": "source_event_counts",
+        "message": "Optional downstream context is absent."
+      },
+      {
+        "code": "OPTIONAL_FIELD_GAP",
+        "field": "probation_expires_at",
+        "message": "Optional downstream context is absent."
+      },
+      {
+        "code": "STATUS_MAPPING_CONFLICT",
+        "field": "probation_expires_at",
+        "message": "Probation status should expose a probation expiry timestamp."
+      },
+      {
+        "code": "MISSING_EVIDENCE_REF",
+        "field": "evidence_refs",
+        "message": "No evidence references were available to preserve in downstream payloads."
+      }
+    ],
+    "open_appeal": null,
+    "requires_human_review": true,
+    "review_state": "override_authorized"
+  },
+  "scope_note": "Read-only compatibility payload from public registry-state outputs; no validator scoring rules or registry mutations are executed.",
+  "score_input_fields": {
+    "evidence_ref_count": 0,
+    "has_authorized_override": true,
+    "has_open_appeal": false,
+    "operator_action_flags": [
+      "apply_override_review",
+      "schedule_followup_review"
+    ],
+    "probation_expires_at": null,
+    "registry_decision": "probation",
+    "registry_status": "probation",
+    "state_flags": [
+      "authorized_override"
+    ],
+    "status_reason_codes": [
+      "MISSING_EVIDENCE_REF",
+      "OPTIONAL_FIELD_GAP",
+      "REQUIRED_FIELD_GAP",
+      "STATUS_MAPPING_CONFLICT",
+      "authorized_override"
+    ],
+    "validator_id": "val-probation-override-001"
+  },
+  "source_registry_record": {
+    "active_status": "probation",
+    "latest_decision": "probation",
+    "latest_decision_at": null,
+    "latest_decision_event_id": null,
+    "projection_source": "registry-state-feed",
+    "validator_id": "val-probation-override-001"
+  },
+  "verdict": "insufficient_evidence"
+}

@@ -1,0 +1,27 @@
+{
+  "compatibility_findings": [],
+  "generated_at": "2026-04-29T00:00:00Z",
+  "history_schema_version": "validator-history-compat.v1",
+  "review_refs": {
+    "authorized_override": null,
+    "open_appeal": null
+  },
+  "review_state": "none",
+  "scope_note": "Append-ready history shape only; this adapter does not append to a live validator-history service.",
+  "timeline_event": {
+    "decision": "promote",
+    "event_id": "dec-002",
+    "event_type": "registry_state_projection",
+    "evidence_refs": [
+      "ipfs://bafy-promote-final",
+      "sha256:promote-summary"
+    ],
+    "occurred_at": "2026-04-26T12:00:00Z",
+    "reason_codes": [
+      "EVIDENCE_COMPLETE",
+      "SLO_RECOVERY_CONFIRMED"
+    ],
+    "status": "active"
+  },
+  "validator_id": "val-promote-001"
+}

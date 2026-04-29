@@ -1,0 +1,67 @@
+{
+  "evidence_refs": [
+    "ipfs://bafy-watchlist-latency"
+  ],
+  "generated_at": "2026-04-29T00:00:00Z",
+  "intake_schema_version": "unl-scoring-compat.v1",
+  "reason_codes": [
+    "APPEAL_OPEN",
+    "LATENCY_VARIANCE",
+    "OPERATOR_EVIDENCE_PENDING",
+    "PEER_REVIEW_REQUESTED",
+    "open_appeal"
+  ],
+  "review_summary": {
+    "authorized_override": null,
+    "compatibility_findings": [],
+    "open_appeal": {
+      "event_id": "rev-001",
+      "evidence_refs": [
+        "ipfs://bafy-watchlist-appeal"
+      ],
+      "expires_at": "2026-05-02T00:00:00Z",
+      "reason_codes": [
+        "APPEAL_OPEN",
+        "OPERATOR_EVIDENCE_PENDING"
+      ],
+      "review_type": "appeal",
+      "state": "open",
+      "target_decision_event_id": "dec-004"
+    },
+    "requires_human_review": true,
+    "review_state": "appeal_open"
+  },
+  "scope_note": "Read-only compatibility payload from public registry-state outputs; no validator scoring rules or registry mutations are executed.",
+  "score_input_fields": {
+    "evidence_ref_count": 1,
+    "has_authorized_override": false,
+    "has_open_appeal": true,
+    "operator_action_flags": [
+      "monitor_next_epoch",
+      "review_appeal"
+    ],
+    "probation_expires_at": null,
+    "registry_decision": "watchlist",
+    "registry_status": "watchlist",
+    "state_flags": [
+      "open_appeal"
+    ],
+    "status_reason_codes": [
+      "APPEAL_OPEN",
+      "LATENCY_VARIANCE",
+      "OPERATOR_EVIDENCE_PENDING",
+      "PEER_REVIEW_REQUESTED",
+      "open_appeal"
+    ],
+    "validator_id": "val-watchlist-appeal-001"
+  },
+  "source_registry_record": {
+    "active_status": "watchlist",
+    "latest_decision": "watchlist",
+    "latest_decision_at": "2026-04-25T08:30:00Z",
+    "latest_decision_event_id": "dec-004",
+    "projection_source": "registry-state-feed",
+    "validator_id": "val-watchlist-appeal-001"
+  },
+  "verdict": "watchlist"
+}

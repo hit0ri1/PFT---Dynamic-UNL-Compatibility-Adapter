@@ -1,0 +1,56 @@
+{
+  "evidence_refs": [],
+  "generated_at": "2026-04-29T00:00:00Z",
+  "intake_schema_version": "unl-scoring-compat.v1",
+  "reason_codes": [
+    "EVIDENCE_REQUIRED",
+    "MANUAL_REVIEW_REQUESTED",
+    "MISSING_EVIDENCE_REF",
+    "missing_evidence"
+  ],
+  "review_summary": {
+    "authorized_override": null,
+    "compatibility_findings": [
+      {
+        "code": "MISSING_EVIDENCE_REF",
+        "field": "evidence_refs",
+        "message": "No evidence references were available to preserve in downstream payloads."
+      }
+    ],
+    "open_appeal": null,
+    "requires_human_review": true,
+    "review_state": "manual_review"
+  },
+  "scope_note": "Read-only compatibility payload from public registry-state outputs; no validator scoring rules or registry mutations are executed.",
+  "score_input_fields": {
+    "evidence_ref_count": 0,
+    "has_authorized_override": false,
+    "has_open_appeal": false,
+    "operator_action_flags": [
+      "attach_evidence",
+      "request_missing_evidence"
+    ],
+    "probation_expires_at": null,
+    "registry_decision": "manual_review",
+    "registry_status": "manual_review",
+    "state_flags": [
+      "missing_evidence"
+    ],
+    "status_reason_codes": [
+      "EVIDENCE_REQUIRED",
+      "MANUAL_REVIEW_REQUESTED",
+      "MISSING_EVIDENCE_REF",
+      "missing_evidence"
+    ],
+    "validator_id": "val-manual-missing-001"
+  },
+  "source_registry_record": {
+    "active_status": "manual_review",
+    "latest_decision": "manual_review",
+    "latest_decision_at": "2026-04-27T10:00:00Z",
+    "latest_decision_event_id": "dec-006",
+    "projection_source": "registry-state-feed",
+    "validator_id": "val-manual-missing-001"
+  },
+  "verdict": "insufficient_evidence"
+}

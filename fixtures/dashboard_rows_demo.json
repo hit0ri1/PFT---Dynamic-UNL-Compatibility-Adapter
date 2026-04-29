@@ -1,0 +1,46 @@
+[
+  {
+    "validator_id": "val-promote-001",
+    "status": "active",
+    "decision": "promote",
+    "queue_reason": null,
+    "missing_evidence": false,
+    "open_appeal": false,
+    "authorized_override": false,
+    "needs_operator": false,
+    "operator_action_flags": ["publish_registry_update"]
+  },
+  {
+    "validator_id": "val-watchlist-appeal-001",
+    "status": "watchlist",
+    "decision": "watchlist",
+    "queue_reason": "open_appeal",
+    "missing_evidence": false,
+    "open_appeal": true,
+    "authorized_override": false,
+    "needs_operator": true,
+    "operator_action_flags": ["monitor_next_epoch", "review_appeal"]
+  },
+  {
+    "validator_id": "val-probation-override-001",
+    "status": "probation",
+    "decision": "probation",
+    "queue_reason": "authorized_override",
+    "missing_evidence": false,
+    "open_appeal": false,
+    "authorized_override": true,
+    "needs_operator": true,
+    "operator_action_flags": ["apply_override_review", "schedule_followup_review"]
+  },
+  {
+    "validator_id": "val-manual-missing-001",
+    "status": "manual_review",
+    "decision": "manual_review",
+    "queue_reason": "missing_evidence",
+    "missing_evidence": true,
+    "open_appeal": false,
+    "authorized_override": false,
+    "needs_operator": true,
+    "operator_action_flags": ["attach_evidence", "request_missing_evidence"]
+  }
+]

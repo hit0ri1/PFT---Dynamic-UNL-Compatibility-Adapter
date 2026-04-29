@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.org/pft/dynamic-unl/validator-history-payload.schema.json",
+  "title": "ValidatorHistoryCompatibilityPayload",
+  "type": "object",
+  "required": [
+    "history_schema_version",
+    "generated_at",
+    "validator_id",
+    "timeline_event",
+    "review_state",
+    "review_refs",
+    "compatibility_findings",
+    "scope_note"
+  ],
+  "properties": {
+    "history_schema_version": { "type": "string" },
+    "generated_at": { "type": "string" },
+    "validator_id": { "type": "string" },
+    "timeline_event": { "type": "object" },
+    "review_state": { "type": "string" },
+    "review_refs": { "type": "object" },
+    "compatibility_findings": { "type": "array", "items": { "type": "object" } },
+    "scope_note": { "type": "string" }
+  }
+}
